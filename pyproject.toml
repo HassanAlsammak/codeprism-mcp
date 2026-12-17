@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codeprism-mcp"
+version = "0.1.0"
+description = "Zero-dependency Model Context Protocol (MCP) server for AST symbol indexing, import graphs, and static security auditing."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [
+  { name = "HassanAlsammak" }
+]
+keywords = ["mcp", "model-context-protocol", "ai-agents", "ast", "static-analysis", "code-intelligence"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+
+[project.scripts]
+codeprism-mcp = "codeprism_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
